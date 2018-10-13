@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask, render_template, request, redirect, url_for
 from blockchain import Blockchain
 from wtforms import Form, StringField
